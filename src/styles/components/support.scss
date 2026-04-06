@@ -1,0 +1,118 @@
+@use '../ui/button' as *;
+@use '../utils' as *;
+
+.support {
+  margin-top: 4rem;
+
+  @include mobile {
+    margin-top: 3rem;
+  }
+
+  &__title {
+    font-size: 1.5rem;
+    text-align: center;
+    color: var(--accent-color);
+    font-weight: var(--h1-font-weight);
+    line-height: 1.474;
+    letter-spacing: 0.02em;
+  }
+
+  &__text {
+    font-size: var(--h2-font-size);
+    font-weight: var(--h1-font-weight);
+    color: var(--headers-color);
+    text-align: center;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+    margin-top: 1.875rem;
+
+    & + & {
+      font-weight: var(--h2-font-weight);
+      line-height: 1.474;
+      margin-top: 1.875rem;
+    }
+
+    @include mobile {
+      font-size: 1.5rem;
+      margin-top: 1rem;
+    }
+  }
+
+  &__form {
+    margin-inline: auto;
+    margin-top: 3.875rem;
+    background-color: white;
+    border-radius: 1.25rem;
+    padding: 1.4375rem 2rem;
+    max-width: 525px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    @include tablet {
+      gap: 1rem;
+      flex-direction: column;
+      align-items: stretch;
+    }
+
+    @include mobile {
+      padding: 1rem;
+    }
+
+    & > div {
+      display: flex;
+      align-items: center;
+      gap: 0.625rem;
+
+      @include mobile {
+        width: 100%;
+      }
+    }
+  }
+
+  &__subscribe-button {
+    @include button;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: var(--button-color-2);
+    line-height: 1.27;
+    border-radius: 1.25rem;
+    padding: 0.675rem 1rem;
+
+    @include tablet {
+      justify-content: center;
+      width: 100%;
+    }
+  }
+
+  &__input {
+    padding-block: 1rem;
+    border-radius: 1.25rem;
+    border: none;
+    font-size: 1.25rem;
+    font-weight: 400;
+    line-height: 1.2;
+    letter-spacing: 0.02em;
+
+    @include mobile {
+      width: 100%;
+      font-size: 1rem;
+    }
+
+    &::placeholder {
+      font-size: 1.25rem;
+      font-weight: 400;
+      line-height: 1.2;
+      letter-spacing: 0.02em;
+
+      @include mobile {
+        font-size: 1rem;
+      }
+    }
+
+    &:focus {
+      outline: none;
+    }
+  }
+}

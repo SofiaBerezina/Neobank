@@ -1,0 +1,74 @@
+@use './utils' as *;
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;700&display=swap');
+
+:root {
+  --font-family: 'Ubuntu';
+
+  --logo-color: #B4387A;
+  --button-color: #003CFF;
+  --button-color-2: #686DF1;
+  --button-hover-color: #7796C0;
+
+  --bg-color-main: #F5F4FF;
+
+  --headers-color: #1C1C1E;
+
+  --text-color-1: #4F5665;
+  --text-color-2: #1D1929;
+
+  --link-hover-color: #B2A35F;
+
+  --accent-color: #EB801D;
+
+  --h1-font-size: 3rem;
+  --h1-font-weight: 700;
+
+  --h2-font-size: 1.875rem;
+  --h2-font-weight: 500;
+
+  --text-font-size-main: 1rem;
+  --text-font-weight-main: 400;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-family), serif;
+  background-color: var(--bg-color-main);
+  min-width: 320px;
+  overflow-x: hidden;
+  max-width: 100%;
+}
+
+
+section, header {
+  padding-inline: 13%;
+  max-width: 1512px;
+  width: 100%;
+  margin-inline: auto;
+  transition: padding 0.3s ease;
+
+  @include desktop {
+    padding-inline: 8%;
+  }
+
+  @include tablet {
+    padding-inline: 5%;
+  }
+
+  @include mobile {
+    padding-inline: 1rem;
+  }
+}
+
+Link, a {
+  text-decoration: none;
+}
+
+ul {
+  list-style: none;
+}

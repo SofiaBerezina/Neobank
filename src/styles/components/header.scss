@@ -1,0 +1,80 @@
+@use '../ui/button' as *;
+@use '../utils' as *;
+
+.header {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  padding-block: 1rem;
+  font-weight: var(--h1-font-weight);
+
+  @include tablet {
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  
+
+  &__logo {
+    color: var(--logo-color);
+    line-height: 112%;
+    font-size: 1.5rem;
+    margin-right: 3rem;
+
+    @include tablet {
+      margin-right: 1rem;
+    }
+
+    @include mobile {
+      margin-right: 0;
+    }
+  }
+
+  nav {
+    @include mobile {
+      order: 3;
+      width: 100%;
+    }
+  }
+
+  &__nav-list {
+    display: flex;
+    gap: 2.5rem;
+
+    @include tablet {
+      gap: 1rem;
+    }
+
+    @include mobile {
+      justify-content: center;
+      flex-wrap: wrap;
+      row-gap: 0.75rem;
+    }
+  }
+
+  &__nav-link {
+    color: var(--text-color-2);
+    transition: color 0.2s ease-in-out;
+    text-wrap: nowrap;
+
+    &:hover {
+      color: var(--link-hover-color);
+    }
+  }
+
+  &__button {
+    @include button;
+    margin-left: 3rem;
+
+    @include tablet {
+      margin-left: 0;
+    }
+
+    @include mobile {
+      order: 2;
+      width: 100%;
+      text-align: center;
+    }
+  }
+}

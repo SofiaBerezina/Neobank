@@ -1,0 +1,111 @@
+@use '../utils' as *;
+
+.currency {
+  margin-top: 6rem;
+  min-width: 930px;
+
+  @include desktop {
+    min-width: 0;
+  }
+
+  @include mobile {
+    margin-top: 3rem;
+  }
+
+  &__widget {
+    background-color: white;
+    padding: 3rem 4rem;
+    border-radius: 2rem;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+    position: relative;
+
+    @include tablet {
+      padding: 2rem;
+    }
+
+    @include mobile {
+      padding: 1.25rem;
+    }
+  }
+
+  &__image {
+    position: absolute;
+    top: 15%;
+    right: 10%;
+    filter: drop-shadow(0 10px 15px rgba(0, 0, 0, 0.5));
+
+    @include tablet {
+      width: 180px;
+      height: auto;
+      right: 2%;
+      top: 10%;
+    }
+
+    @include mobile {
+      display: none;
+    }
+  }
+
+  &__title {
+    font-size: var(--h2-font-size);
+    font-weight: var(--h2-font-weight);
+  }
+
+  &__subtitle {
+    font-size: 1.25rem;
+    margin-top: 2rem;
+
+    @include mobile {
+      margin-top: 1rem;
+    }
+  }
+
+  &__list {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(100px, 130px));
+    gap: 1rem;
+    list-style: none;
+    margin-top: 2rem;
+
+    @include tablet {
+      grid-template-columns: repeat(2, minmax(120px, 1fr));
+      max-width: 420px;
+    }
+
+    @include mobile {
+      grid-template-columns: 1fr;
+      max-width: none;
+      margin-top: 1rem;
+    }
+  }
+
+  &__item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--button-color);
+    padding: 1rem;
+    border-radius: 1rem;
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  }
+
+  &__link {
+    display: block;
+    text-decoration: none;
+    color: grey;
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-top: 4rem;
+
+    @include tablet {
+      margin-top: 2rem;
+    }
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}

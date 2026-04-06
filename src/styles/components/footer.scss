@@ -1,0 +1,75 @@
+@use '../utils' as *;
+
+.footer {
+  margin-top: 6.1875rem;
+  background-color: var(--button-color-2);
+  width: 100%;
+  padding: 6rem 13.375rem;
+  color: white;
+  font-weight: var(--text-font-weight-main);
+  font-size: var(--text-font-size-main);
+  display: flex;
+  gap: 2rem;
+  flex-direction: column;
+
+  @include desktop {
+    padding: 4rem 8%;
+  }
+
+  @include tablet {
+    padding: 3rem 5%;
+  }
+
+  @include mobile {
+    padding: 2rem 1rem;
+    margin-top: 4rem;
+  }
+
+  a {
+    color: white;
+    line-height: 1.474;
+    letter-spacing: 0.02em;
+  }
+
+  &__contacts {
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+
+    @include tablet {
+      flex-direction: column;
+      gap: 1rem;
+    }
+
+    & > div {
+      display: flex;
+      flex-direction: column;
+      gap: 0.375rem;
+    }
+  }
+
+  &__phone-number {
+    font-size: var(--h2-font-size);
+    font-weight: var(--h1-font-weight);
+    letter-spacing: 0;
+    color: white;
+
+    @include mobile {
+      font-size: 1.5rem;
+    }
+  }
+
+  &__list {
+    display: flex;
+    column-gap: 2rem;
+    row-gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  &__text {
+    padding-top: 2rem;
+    border-top: 2px solid white;
+    line-height: 1.474;
+    letter-spacing: 0.02em;
+  }
+}

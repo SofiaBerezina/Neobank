@@ -1,0 +1,18 @@
+@mixin button {
+  font-family: inherit;
+  color: white;
+  background-color: var(--button-color);
+  border-radius: 1rem;
+  padding: 1rem;
+  font-weight: var(--h1-font-weight);
+  font-size: var(--text-font-size-main);
+  width: fit-content;
+  border: none;
+  cursor: pointer;
+  text-wrap: nowrap;
+  transition: background-color 0.2s ease-in-out;
+
+  &:hover, &:disabled {
+    background-color: var(--button-hover-color);
+  }
+}
